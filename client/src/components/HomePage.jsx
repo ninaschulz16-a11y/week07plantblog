@@ -11,7 +11,7 @@ export default function HomePage() {
   useEffect(() => {
     async function fetchPosts() {
       try {
-        const response = await fetch("http://localhost:8080/posts");
+        const response = await fetch("https://week07plantblog.onrender.com/posts");
         const data = await response.json();
         setPosts(data);
       } catch (err) {
@@ -25,7 +25,7 @@ export default function HomePage() {
   useEffect(() => {
     async function fetchCategories() {
       try {
-        const response = await fetch("http://localhost:8080/categories");
+        const response = await fetch("https://week07plantblog.onrender.com/categories");
         const data = await response.json();
         setCategories(data);
       } catch (err) {

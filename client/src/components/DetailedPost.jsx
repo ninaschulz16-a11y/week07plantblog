@@ -9,7 +9,7 @@ export default function DetailedPost() {
 
   async function fetchComments() {
     try {
-      const response = await fetch(`http://localhost:8080/comments/${id}`);
+      const response = await fetch(`https://week07plantblog.onrender.com/comments/${id}`);
       const data = await response.json();
       setComments(data);
     } catch (err) {
@@ -20,7 +20,7 @@ export default function DetailedPost() {
   useEffect(() => {
     async function fetchPost() {
       try {
-        const response = await fetch(`http://localhost:8080/posts/${id}`);
+        const response = await fetch(`https://week07plantblog.onrender.com/posts/${id}`);
         const data = await response.json();
         setPost(data);
       } catch (err) {

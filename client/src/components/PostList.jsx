@@ -7,7 +7,7 @@ export default function PostList(){
     useEffect(()=> {
         async function fetchPosts() {
             try{
-                const response = await fetch ("http://localhost:8080/posts");
+                const response = await fetch ("https://week07plantblog.onrender.com/posts");
                 const data = await response.json();
                 setPosts(data);
             } catch (err) {

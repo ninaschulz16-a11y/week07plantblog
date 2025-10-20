@@ -8,7 +8,7 @@ export default function CategoryPage() {
   useEffect(() => {
     async function fetchCategoryPosts() {
       try {
-        const response = await fetch(`http://localhost:8080/posts/category/${categoryName}`);
+        const response = await fetch(`https://week07plantblog.onrender.com/posts/category/${categoryName}`);
         const data = await response.json();
         setPosts(data);
       } catch (err) {
