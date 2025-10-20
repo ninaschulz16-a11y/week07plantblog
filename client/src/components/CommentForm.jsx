@@ -15,7 +15,7 @@ export default function CommentForm({ postId, onNewComment }){
         setLoading(true);
 
         try {
-            const response = await fetch(`http://localhost:8080/comments`, {
+            const response = await fetch(`https://week07plantblog.onrender.com/comments`, {
                 method: "POST",
                 headers: { "Content-Type": "application/json"},
                 body: JSON.stringify({post_id: postId, author, content }),
